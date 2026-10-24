@@ -1,0 +1,6 @@
+{
+  "name": "TaskPilot — Smart AI Study Planner",
+  "description": "A smart, client-side study planner that organizes coursework, priorities, and deadlines into optimized daily study timetables without requiring API keys.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
